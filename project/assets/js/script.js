@@ -1,4 +1,4 @@
-// Handle form submission
+
 const regForm = document.querySelector(
   'form[aria-label="Electronic device recycling registration form"]'
 );
@@ -9,7 +9,6 @@ regForm.addEventListener("submit", (e) => {
   regForm.reset();
 });
 
-// Handle newsletter subscription
 const subscribeForm = document.getElementById("subscribeForm");
 
 subscribeForm.addEventListener("submit", (e) => {
@@ -18,3 +17,4 @@ subscribeForm.addEventListener("submit", (e) => {
   alert("Subscribed with " + emailInput.value + ". Thank you for staying updated!");
   subscribeForm.reset();
 });
+
